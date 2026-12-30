@@ -4,6 +4,7 @@ These projects are relevant to AI second-brain architecture but are not yet full
 
 | Project | Why it matters | Current status |
 |---|---|---|
+| [Reveries](https://github.com/Eldridge-Frost/reveries) | Local-first companion memory container: chat is the one record; stars flag, pins distill a fact with its source turn and original kept every turn; automatic summarization, sparks/thoughts pinned to the turn, Lucy's tape, temporal bridge, time to first memory; corrections supersede, never delete. Free, no account/subscription, bring your own model; source-available CC BY-NC-ND 4.0, not open source. Sibling: [WiseGuy](https://github.com/Eldridge-Frost/wiseguy) (Hotline voice). Also [$5 pay-what-you-want on itch.io](https://eldridgefrost.itch.io/reveries); [GoFundMe, $10,000 goal](https://gofund.me/53cd59720). | Emerging local-first companion-memory candidate; watchlist only, not a full evaluated profile — no MCP/API memory layer for other tools yet. |
 | Letta / MemGPT | Stateful agent architecture with memory blocks, archival memory, and agent-managed context. | Baseline candidate for agent-framework memory. |
 | Mem.ai | AI notes app with API/MCP and consumer knowledge assistant positioning. | Candidate for AI notes / PKM product category. |
 | Tana | Structured knowledge graph notes with Supertags and AI commands. | Candidate for schema-heavy PKM category. |
